@@ -1,0 +1,11 @@
+[Unit]
+Description=Actualización semanal APT (viernes)
+Documentation=file:///usr/local/sbin/weekly-apt-update.sh
+
+[Service]
+Type=oneshot
+EnvironmentFile=-/etc/default/weekly-apt-update
+ExecStart=/usr/local/sbin/weekly-apt-update.sh
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[Unit]
+Description=Programar actualización APT cada viernes 09:00
+Requires=weekly-apt-update.service
+
+[Timer]
+OnCalendar=Fri *-*-* 09:00:00
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

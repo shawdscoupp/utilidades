@@ -1,0 +1,12 @@
+# /etc/default/weekly-apt-update — opcional; el script lo carga al inicio.
+#
+# Notificaciones: por defecto el script detecta en cada ejecución al usuario con
+# sesión gráfica activa (loginctl). La primera vez que ejecutes el script en un
+# TTY interactivo (sudo .../weekly-apt-update.sh) te preguntará el modo y puede
+# crear /etc/weekly-apt-update.notify.conf.
+#
+# Anulación manual (prioridad sobre notify.conf si defines usuario aquí):
+#WEEKLY_APT_NOTIFY_USER=usuario_fijo
+#WEEKLY_APT_DISPLAY=:0
+#WEEKLY_APT_XAUTHORITY=/home/usuario_fijo/.Xauthority
+#WEEKLY_APT_DBUS=unix:path=/run/user/UID/bus
